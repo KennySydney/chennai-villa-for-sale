@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luxury Villa for Sale – Perungudi, OMR, Chennai</title>
+  <meta name="description" content="5-bedroom luxury villa in a gated community of 14 villas, Perungudi off OMR, Chennai. 4800 sqft, fully furnished, pool, gym, sauna, 24hr security." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --gold: #c9a84c;
+      --gold-light: #e8d5a3;
+      --dark: #1a1a1a;
+      --mid: #3a3a3a;
+      --text: #4a4a4a;
+      --light: #f8f6f2;
+      --white: #ffffff;
+    }
+
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); }
+
+    /* ── HERO ── */
+    .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 600px;
+      overflow: hidden;
+    }
+    .hero img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      object-position: center 40%;
+    }
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to bottom, rgba(0,0,0,.25) 0%, rgba(0,0,0,.55) 100%);
+      display: flex; flex-direction: column;
+      justify-content: flex-end;
+      padding: 3rem 4rem 4rem;
+    }
+    .hero-badge {
+      display: inline-block;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-size: .7rem;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      padding: .35rem 1rem;
+      margin-bottom: 1.25rem;
+      width: fit-content;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 5vw, 4rem);
+      color: var(--white);
+      line-height: 1.15;
+      max-width: 680px;
+    }
+    .hero-sub {
+      margin-top: .75rem;
+      color: rgba(255,255,255,.8);
+      font-size: 1.05rem;
+      font-weight: 300;
+      letter-spacing: .03em;
+    }
+    .hero-cta {
+      margin-top: 2rem;
+      display: flex; gap: 1rem; flex-wrap: wrap;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: var(--white);
+      text-decoration: none;
+      padding: .85rem 2rem;
+      font-size: .85rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      transition: background .2s;
+    }
+    .btn-primary:hover { background: #b8933c; }
+    .btn-outline {
+      border: 1px solid rgba(255,255,255,.7);
+      color: var(--white);
+      text-decoration: none;
+      padding: .85rem 2rem;
+      font-size: .85rem;
+      font-weight: 500;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      transition: background .2s, border-color .2s;
+    }
+    .btn-outline:hover { background: rgba(255,255,255,.1); }
+
+    /* ── KEY STATS BAR ── */
+    .stats-bar {
+      background: var(--dark);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0;
+    }
+    .stat {
+      flex: 1 1 140px;
+      text-align: center;
+      padding: 1.6rem 1.5rem;
+      border-right: 1px solid #333;
+    }
+    .stat:last-child { border-right: none; }
+    .stat-value {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .stat-label {
+      display: block;
+      font-size: .68rem;
+      color: rgba(255,255,255,.5);
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      margin-top: .4rem;
+    }
+
+    /* ── SECTIONS ── */
+    section { padding: 5rem 4rem; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-label {
+      font-size: .7rem;
+      font-weight: 600;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: .75rem;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.7rem, 3vw, 2.6rem);
+      color: var(--dark);
+      line-height: 1.25;
+      margin-bottom: 1.5rem;
+    }
+    .divider {
+      width: 50px; height: 2px;
+      background: var(--gold);
+      margin-bottom: 2rem;
+    }
+
+    /* ── OVERVIEW ── */
+    .overview { background: var(--light); }
+    .overview-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    .overview-text p {
+      line-height: 1.8;
+      margin-bottom: 1rem;
+      font-size: .97rem;
+      color: var(--text);
+    }
+    .overview-highlights {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+    .highlight-card {
+      background: var(--white);
+      padding: 1.5rem;
+      border-left: 3px solid var(--gold);
+    }
+    .highlight-card h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      color: var(--dark);
+      margin-bottom: .35rem;
+    }
+    .highlight-card p {
+      font-size: .82rem;
+      color: #777;
+      line-height: 1.5;
+    }
+
+    /* ── GALLERY ── */
+    .gallery { padding: 5rem 4rem; }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: 280px 280px;
+      gap: 12px;
+      margin-top: 2.5rem;
+    }
+    .gallery-item {
+      overflow: hidden;
+      position: relative;
+    }
+    .gallery-item:first-child {
+      grid-row: 1 / 3;
+    }
+    .gallery-item img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform .5s ease;
+    }
+    .gallery-item:hover img { transform: scale(1.04); }
+    .gallery-caption {
+      position: absolute; bottom: 0; left: 0; right: 0;
+      padding: .75rem 1rem;
+      background: linear-gradient(transparent, rgba(0,0,0,.6));
+      color: var(--white);
+      font-size: .75rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      opacity: 0;
+      transition: opacity .3s;
+    }
+    .gallery-item:hover .gallery-caption { opacity: 1; }
+
+    /* ── FLOOR LAYOUT ── */
+    .layout-bg { background: var(--dark); }
+    .layout-bg .section-title { color: var(--white); }
+    .layout-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      margin-top: 2.5rem;
+    }
+    .level-card {
+      border: 1px solid #333;
+      padding: 2rem 1.75rem;
+    }
+    .level-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      color: var(--gold);
+      margin-bottom: 1rem;
+      padding-bottom: .75rem;
+      border-bottom: 1px solid #333;
+    }
+    .level-card ul {
+      list-style: none;
+      padding: 0;
+    }
+    .level-card ul li {
+      font-size: .85rem;
+      color: rgba(255,255,255,.65);
+      padding: .4rem 0;
+      border-bottom: 1px solid #2a2a2a;
+      padding-left: 1rem;
+      position: relative;
+    }
+    .level-card ul li::before {
+      content: '';
+      position: absolute; left: 0; top: 50%;
+      transform: translateY(-50%);
+      width: 4px; height: 4px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    /* ── AMENITIES ── */
+    .amenities { background: var(--light); }
+    .amenities-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      margin-top: 2.5rem;
+    }
+    .amenity {
+      background: var(--white);
+      padding: 2rem 1.5rem;
+      text-align: center;
+      transition: box-shadow .2s;
+    }
+    .amenity:hover { box-shadow: 0 8px 30px rgba(0,0,0,.08); }
+    .amenity-icon {
+      font-size: 2rem;
+      margin-bottom: .75rem;
+      display: block;
+    }
+    .amenity h4 {
+      font-size: .85rem;
+      font-weight: 600;
+      color: var(--dark);
+      margin-bottom: .3rem;
+    }
+    .amenity p {
+      font-size: .75rem;
+      color: #999;
+    }
+
+    /* ── VASTU ── */
+    .vastu-strip {
+      background: var(--gold);
+      padding: 3rem 4rem;
+      text-align: center;
+    }
+    .vastu-strip p {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.1rem, 2vw, 1.5rem);
+      color: var(--white);
+      max-width: 800px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+
+    /* ── LOCATION ── */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+    .location-map {
+      background: #e5e3df;
+      aspect-ratio: 4/3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .location-map iframe {
+      width: 100%; height: 100%;
+      border: none;
+    }
+    .location-details h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      color: var(--dark);
+      margin-bottom: 1.25rem;
+    }
+    .location-points {
+      list-style: none;
+    }
+    .location-points li {
+      display: flex;
+      gap: 1rem;
+      padding: .9rem 0;
+      border-bottom: 1px solid #eee;
+      align-items: flex-start;
+    }
+    .location-points li:last-child { border-bottom: none; }
+    .loc-icon {
+      font-size: 1.1rem;
+      flex-shrink: 0;
+      margin-top: .1rem;
+    }
+    .loc-text strong {
+      display: block;
+      font-size: .85rem;
+      color: var(--dark);
+      font-weight: 600;
+    }
+    .loc-text span {
+      font-size: .8rem;
+      color: #888;
+    }
+
+    /* ── CONTACT ── */
+    .contact { background: var(--dark); }
+    .contact .section-title { color: var(--white); }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      margin-top: 2.5rem;
+    }
+    .contact-card {
+      border: 1px solid #333;
+      padding: 2.5rem;
+    }
+    .contact-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      color: var(--gold);
+      margin-bottom: .3rem;
+    }
+    .contact-card .role {
+      font-size: .75rem;
+      color: #777;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+    .contact-line {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      margin-bottom: .85rem;
+    }
+    .contact-line span:first-child {
+      font-size: 1rem;
+    }
+    .contact-line a, .contact-line span:last-child {
+      color: rgba(255,255,255,.75);
+      font-size: .9rem;
+      text-decoration: none;
+    }
+    .contact-line a:hover { color: var(--gold); }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #111;
+      padding: 1.75rem 4rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    footer p {
+      font-size: .75rem;
+      color: #555;
+    }
+    .footer-brand {
+      font-family: 'Playfair Display', serif;
+      color: var(--gold);
+      font-size: .9rem;
+      letter-spacing: .05em;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      section { padding: 3.5rem 2rem; }
+      .hero-overlay { padding: 2rem 2rem 3rem; }
+      .overview-grid, .location-grid, .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+      }
+      .gallery-item:first-child { grid-row: auto; }
+      .layout-grid { grid-template-columns: 1fr; }
+      .amenities-grid { grid-template-columns: repeat(2, 1fr); }
+      footer { padding: 1.5rem 2rem; }
+    }
+    @media (max-width: 560px) {
+      .stats-bar { flex-direction: column; }
+      .stat { border-right: none; border-bottom: 1px solid #333; }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .overview-highlights { grid-template-columns: 1fr; }
+      .amenities-grid { grid-template-columns: 1fr 1fr; }
+      .vastu-strip { padding: 2.5rem 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <img src="Gated Community.jpg" alt="Kalyani Gated Community, Perungudi Chennai by night" />
+    <div class="hero-overlay">
+      <span class="hero-badge">For Sale &nbsp;·&nbsp; Perungudi, Chennai</span>
+      <h1>A Rare Luxury Villa in an&nbsp;Exclusive Gated Community</h1>
+      <p class="hero-sub">Kalyani Villas &nbsp;·&nbsp; Old Mahabalipuram Road (OMR) &nbsp;·&nbsp; 5 Bed &nbsp;·&nbsp; 4,800 sqft &nbsp;·&nbsp; Fully Furnished</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn-primary">Enquire Now</a>
+        <a href="#gallery" class="btn-outline">View Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── KEY STATS ── -->
+  <div class="stats-bar">
+    <div class="stat"><span class="stat-value">5</span><span class="stat-label">Bedrooms</span></div>
+    <div class="stat"><span class="stat-value">6</span><span class="stat-label">Bathrooms</span></div>
+    <div class="stat"><span class="stat-value">4,800</span><span class="stat-label">Sqft Built-up</span></div>
+    <div class="stat"><span class="stat-value">1</span><span class="stat-label">Ground Land</span></div>
+    <div class="stat"><span class="stat-value">14</span><span class="stat-label">Villas Total</span></div>
+    <div class="stat"><span class="stat-value">2</span><span class="stat-label">Car Parks</span></div>
+  </div>
+
+  <!-- ── OVERVIEW ── -->
+  <section class="overview">
+    <div class="section-inner">
+      <div class="overview-grid">
+        <div class="overview-text">
+          <p class="section-label">About This Property</p>
+          <h2 class="section-title">Spacious, Serene &amp; Seconds from OMR</h2>
+          <div class="divider"></div>
+          <p>Nestled just 500 metres off the Old Mahabalipuram Road — Chennai's premier IT corridor — this stunning villa offers the rare combination of city connectivity and tranquil residential living.</p>
+          <p>Part of an intimate community of only 14 luxury villas, the property sits on one full ground of land and spans approximately 4,800 sqft of built-up space, including an undivided share in the premium common facilities. The community is home to a cosmopolitan mix of multinational residents.</p>
+          <p>Designed by a qualified architect according to <em>Vastu Shastra</em> principles and finished by a professional interior designer, every detail — from the grand formal dining room to the private balconies — has been considered for comfort and elegance.</p>
+        </div>
+        <div class="overview-highlights">
+          <div class="highlight-card">
+            <h4>Prime Location</h4>
+            <p>500m from OMR; easy access to IT parks, hospitals, schools &amp; the airport</p>
+          </div>
+          <div class="highlight-card">
+            <h4>Gated &amp; Secure</h4>
+            <p>24-hour manned security, facility manager &amp; resident housekeeper</p>
+          </div>
+          <div class="highlight-card">
+            <h4>Fully Furnished</h4>
+            <p>Professionally interior-designed and move-in ready</p>
+          </div>
+          <div class="highlight-card">
+            <h4>Exclusive Community</h4>
+            <p>Only 14 villas; quiet, private &amp; multinational neighbourhood</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── GALLERY ── -->
+  <section class="gallery" id="gallery">
+    <div class="section-inner">
+      <p class="section-label">Photo Gallery</p>
+      <h2 class="section-title">Inside &amp; Outside</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="section-inner">
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="Entrance.jpg" alt="Villa entrance exterior" />
+          <div class="gallery-caption">Villa Exterior</div>
+        </div>
+        <div class="gallery-item">
+          <img src="Dining.jpg" alt="Formal dining room with 10-seat table" />
+          <div class="gallery-caption">Formal Dining Room</div>
+        </div>
+        <div class="gallery-item">
+          <img src="Formal Living Room.jpg" alt="Formal living room" />
+          <div class="gallery-caption">Formal Living Room</div>
+        </div>
+        <div class="gallery-item">
+          <img src="Pool.jpg" alt="Swimming pool at night" />
+          <div class="gallery-caption">Swimming Pool</div>
+        </div>
+        <div class="gallery-item">
+          <img src="Gym.jpg" alt="Fully equipped gymnasium" />
+          <div class="gallery-caption">Gymnasium</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FLOOR LAYOUT ── -->
+  <section class="layout-bg">
+    <div class="section-inner">
+      <p class="section-label" style="color: #c9a84c;">Floor Layout</p>
+      <h2 class="section-title">Thoughtfully Planned Across Three Levels</h2>
+      <div class="divider"></div>
+      <div class="layout-grid">
+        <div class="level-card">
+          <h3>Ground Floor</h3>
+          <ul>
+            <li>Open-plan living &amp; family lounge</li>
+            <li>Formal living room</li>
+            <li>Large formal dining (10-seat table)</li>
+            <li>Full kitchen &amp; compact pantry</li>
+            <li>Wash area &amp; guest bathroom</li>
+            <li>Washbasin corner</li>
+          </ul>
+        </div>
+        <div class="level-card">
+          <h3>First Floor — Bedrooms</h3>
+          <ul>
+            <li>5 spacious bedrooms</li>
+            <li>All with attached en-suite bathrooms</li>
+            <li>All with private balconies</li>
+            <li>Built-in wardrobes throughout</li>
+            <li>Air conditioning in all rooms</li>
+          </ul>
+        </div>
+        <div class="level-card">
+          <h3>Roof Level</h3>
+          <ul>
+            <li>Servants' room &amp; bathroom</li>
+            <li>Dedicated laundry area</li>
+            <li>Spacious open terrace</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── AMENITIES ── -->
+  <section class="amenities">
+    <div class="section-inner">
+      <p class="section-label">Community Amenities</p>
+      <h2 class="section-title">Resort-Style Living, Every Day</h2>
+      <div class="divider"></div>
+      <div class="amenities-grid">
+        <div class="amenity">
+          <span class="amenity-icon">🏊</span>
+          <h4>Swimming Pool</h4>
+          <p>Private community pool with showers &amp; toilets</p>
+        </div>
+        <div class="amenity">
+          <span class="amenity-icon">🏋️</span>
+          <h4>Gymnasium</h4>
+          <p>Fully equipped gym within the complex</p>
+        </div>
+        <div class="amenity">
+          <span class="amenity-icon">🧖</span>
+          <h4>Sauna</h4>
+          <p>Dedicated sauna for residents</p>
+        </div>
+        <div class="amenity">
+          <span class="amenity-icon">🔒</span>
+          <h4>24-Hour Security</h4>
+          <p>Round-the-clock manned security personnel</p>
+        </div>
+        <div class="amenity">
+          <span class="amenity-icon">🏠</span>
+          <h4>Facility Manager</h4>
+          <p>On-site manager handling all common area needs</p>
+        </div>
+        <div class="amenity">
+          <span class="amenity-icon">🧹</span>
+          <h4>Housekeeper</h4>
+          <p>Shared housekeeper service for residents</p>
+        </div>
+        <div class="amenity">
+          <span class="amenity-icon">🌿</span>
+          <h4>Landscaping</h4>
+          <p>Part-time gardener maintaining lush grounds</p>
+        </div>
+        <div class="amenity">
+          <span class="amenity-icon">🚗</span>
+          <h4>2 Car Parks</h4>
+          <p>Covered parking for two vehicles</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── VASTU STRIP ── -->
+  <div class="vastu-strip">
+    <p>"Architect-designed in accordance with <strong>Vastu Shastra</strong> principles, and furnished throughout by a professional interior designer — this home is as auspicious as it is beautiful."</p>
+  </div>
+
+  <!-- ── LOCATION ── -->
+  <section>
+    <div class="section-inner">
+      <div class="location-grid">
+        <div>
+          <p class="section-label">Location</p>
+          <h2 class="section-title">Perungudi, OMR — The Heart of Chennai's Tech Belt</h2>
+          <div class="divider"></div>
+          <ul class="location-points">
+            <li>
+              <span class="loc-icon">📍</span>
+              <div class="loc-text">
+                <strong>Address</strong>
+                <span>Perungudi, Old Mahabalipuram Road (OMR), Chennai</span>
+              </div>
+            </li>
+            <li>
+              <span class="loc-icon">🛣️</span>
+              <div class="loc-text">
+                <strong>OMR Access</strong>
+                <span>Just 500 m from OMR — quiet yet supremely connected</span>
+              </div>
+            </li>
+            <li>
+              <span class="loc-icon">💼</span>
+              <div class="loc-text">
+                <strong>IT Corridor</strong>
+                <span>Minutes to Tidel Park, RMZ Millenia, Ascendas IT Park &amp; more</span>
+              </div>
+            </li>
+            <li>
+              <span class="loc-icon">🏥</span>
+              <div class="loc-text">
+                <strong>Healthcare</strong>
+                <span>Close to Apollo Hospitals, Fortis Malar &amp; MIOT International</span>
+              </div>
+            </li>
+            <li>
+              <span class="loc-icon">🎓</span>
+              <div class="loc-text">
+                <strong>Schools &amp; Colleges</strong>
+                <span>Access to leading international and CBSE schools nearby</span>
+              </div>
+            </li>
+            <li>
+              <span class="loc-icon">✈️</span>
+              <div class="loc-text">
+                <strong>Chennai Airport</strong>
+                <span>Approximately 20–25 minutes via ECR/GST Road</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="location-map">
+          <iframe
+            src="https://maps.google.com/maps?q=Perungudi,+OMR,+Chennai&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Property location map">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="contact" id="contact">
+    <div class="section-inner">
+      <p class="section-label" style="color: var(--gold);">Get In Touch</p>
+      <h2 class="section-title">Arrange a Private Viewing</h2>
+      <div class="divider"></div>
+      <p style="color: rgba(255,255,255,.55); font-size: .9rem; max-width: 560px; margin-bottom: 2.5rem;">
+        Enquiries welcome from buyers in India and overseas. Contact either of the owners directly to arrange an inspection or for any questions about the property.
+      </p>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Susha Thomas</h3>
+          <p class="role">Owner — International Enquiries (Australia)</p>
+          <div class="contact-line">
+            <span>📱</span>
+            <a href="tel:+61243798579">+61 2437 985 799</a>
+          </div>
+          <div class="contact-line">
+            <span>📧</span>
+            <a href="mailto:thomas.alex@bigpond.com">thomas.alex@bigpond.com</a>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>Suju Alex</h3>
+          <p class="role">Owner — India Enquiries (Chennai)</p>
+          <div class="contact-line">
+            <span>📱</span>
+            <a href="tel:+919840062552">+91 98400 62552</a>
+          </div>
+          <div class="contact-line">
+            <span>📞</span>
+            <span style="color: rgba(255,255,255,.75);">Also available on WhatsApp</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <span class="footer-brand">Kalyani Villas, Perungudi, Chennai</span>
+    <p>Private sale — all enquiries direct to owners &nbsp;·&nbsp; Chennai, Tamil Nadu, India</p>
+  </footer>
+
+</body>
+</html>
